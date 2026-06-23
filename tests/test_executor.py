@@ -9,6 +9,9 @@ from src.storage.row_store import RowStore
 from src.engine.executor import Executor
 
 
+executor = Executor(RowStore())
+
+
 def run_query(sql: str, executor: Executor) -> list[dict]:
     stmt = Parser(sql).parse()
     return executor.execute(stmt)
@@ -104,8 +107,6 @@ def test_hash_index():
 
 if __name__ == "__main__":
     print("Running executor tests...")
-    store = RowStore()
-    executor = Executor(store)
 
     test_filter_eq()
     test_filter_gt()

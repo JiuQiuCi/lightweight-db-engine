@@ -2,6 +2,10 @@
 
 一个纯 Python 实现的三层架构 SQL 数据库引擎，支持手写递归下降解析器、可插拔存储引擎（行存/列存）、哈希索引加速和火山模型查询执行。**零外部依赖**，仅需 Python 标准库即可运行。
 
+**GitHub 仓库**：https://github.com/JiuQiuCi/lightweight-db-engine
+
+数据库课程项目：README 保留运行、测试、SQL 子集、示例和核心模块说明，便于复现实验与阅读代码。
+
 ---
 
 ## 目录
@@ -49,7 +53,7 @@
 │       └── data_gen.py         # 测试数据生成器（10万+行）
 ├── tests/
 │   ├── test_parser.py          # 解析器单元测试（10 项）
-│   └── test_executor.py        # 执行器集成测试（12 项）
+│   └── test_executor.py        # 执行器集成测试（11 项）
 └── data/
     └── orders.csv              # 测试数据（生成后）
 ```
